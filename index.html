@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chelu Antonette A. Cagayat Portfolio</title>
+    <!-- Favicon -->
+    <link rel="icon" href="me.jpg" type="image/jpeg">
+
+    <style>
+        /* RESET */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial', sans-serif;
+        }
+
+        body {
+            background: #000;
+            color: #fff;
+            overflow-x: hidden;
+        }
+
+        /* BACKGROUND ANIMATION */
+        canvas {
+            position: fixed;
+            top: 0;
+            left: 0;
+            z-index: -1;
+        }
+
+        /* CONTAINER */
+        .container {
+            max-width: 1200px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        /* HEADER */
+        header {
+            text-align: center;
+            padding: 50px 20px 20px 20px;
+        }
+
+        header h1 {
+            font-size: 3rem;
+            font-weight: bold;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            color: #ccc;
+            margin-bottom: 15px;
+        }
+
+        /* RESUME BUTTON */
+        .resume-btn {
+            display: inline-block;
+            background: #fff;
+            color: #000;
+            padding: 10px 20px;
+            border-radius: 5px;
+            margin-top: 10px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: all 0.3s ease;
+        }
+
+        .resume-btn:hover {
+            background: #ccc;
+        }
+
+        /* IMAGE */
+        .profile-img {
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            overflow: hidden;
+            margin: 30px auto;
+            border: 3px solid #fff;
+        }
+
+        .profile-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        /* SECTION BOXES */
+        .section {
+            background: rgba(255,255,255,0.05);
+            border: 1px solid #fff;
+            padding: 30px;
+            margin: 30px 0;
+            border-radius: 15px;
+        }
+
+        .section h2 {
+            font-size: 2rem;
+            margin-bottom: 20px;
+            border-bottom: 1px solid #fff;
+            display: inline-block;
+            padding-bottom: 5px;
+        }
+
+        .section p, .section li {
+            font-size: 1rem;
+            margin-bottom: 10px;
+            line-height: 1.5;
+        }
+
+        ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        /* RESPONSIVE GRID */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        /* FOOTER */
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: #888;
+            font-size: 0.9rem;
+        }
+
+        /* ANIMATION OF BOXES */
+        .section {
+            transform: translateY(50px);
+            opacity: 0;
+            animation: fadeInUp 1s forwards;
+        }
+
+        .section:nth-child(2) { animation-delay: 0.2s; }
+        .section:nth-child(3) { animation-delay: 0.4s; }
+        .section:nth-child(4) { animation-delay: 0.6s; }
+        .section:nth-child(5) { animation-delay: 0.8s; }
+
+        @keyframes fadeInUp {
+            to {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+    </style>
+</head>
+<body>
+    <canvas id="background"></canvas>
+
+    <header>
+        <div class="profile-img">
+            <img src="me.jpg" alt="Chelu Antonette A. Cagayat">
+        </div>
+        <h1>Chelu Antonette A. Cagayat</h1>
+        <p>09451456530 • cheluantonette.cagayat@lspu.edu.ph • Brgy Gonzales Pakil Laguna</p>
+        <!-- RESUME BUTTON AT THE TOP -->
+        <a class="resume-btn" href="resume.jpg" target="_blank">Download Resume</a>
+        <!-- PROFILE IMAGE BELOW HEADER -->
+        
+    </header>
+
+    <div class="container">
+        <!-- ABOUT ME -->
+        <div class="section">
+            <h2>About Me</h2>
+            <p>Driven IT graduate with a focus on Service Management and practical experience in technical support and process improvement. Certified Lean Six Sigma White Belt, equipped with strong analytical and communication skills, committed to delivering efficient IT solutions and outstanding customer support.</p>
+        </div>
+
+        <!-- SKILLS -->
+        <div class="section">
+            <h2>Skills</h2>
+            <ul>
+                <li>Management Skills</li>
+                <li>Creativity</li>
+                <li>Digital Marketing</li>
+            </ul>
+        </div>
+
+        <!-- WORK EXPERIENCE -->
+        <div class="section">
+            <h2>Work Experience</h2>
+            <ul>
+                <li><strong>Benitos Cafe (2020-2022) - Marketing Manager:</strong> Handles customer inquiries and concerns through the restaurant's Facebook page.</li>
+                <li><strong>Benitos Cafe (2022-2023) - Social Media Support:</strong> Handled customer concerns, managed costing, and supervised employees while developing skills in problem-solving, financial analysis, and leadership.</li>
+            </ul>
+        </div>
+
+        <!-- EDUCATION -->
+        <div class="section">
+            <h2>Education</h2>
+            <ul>
+                <li><strong>College (2022-Present):</strong> Laguna State Polytechnic University - BS Information Technology, Major in Service Management</li>
+                <li><strong>Senior High School (2020-2022):</strong> Balian Integrated National High School - Strand: Humanities and Social Sciences</li>
+            </ul>
+        </div>
+
+        <!-- LANGUAGE & REFERENCES -->
+        <div class="section grid">
+            <div>
+                <h2>Languages</h2>
+                <ul>
+                    <li>English</li>
+                    <li>Filipino</li>
+                </ul>
+            </div>
+            <div>
+                <h2>References</h2>
+                <p>Phone: 09938211728</p>
+                <p>Email: bernadethcegayat@gmail.com</p>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        &copy; 2025 Chelu Antonette A. Cagayat
+    </footer>
+
+    <script>
+        // BACKGROUND ANIMATION
+        const canvas = document.getElementById('background');
+        const ctx = canvas.getContext('2d');
+        let width = canvas.width = window.innerWidth;
+        let height = canvas.height = window.innerHeight;
+
+        const particles = [];
+        const particleCount = 80;
+
+        function random(min, max) {
+            return Math.random() * (max - min) + min;
+        }
+
+        class Particle {
+            constructor() {
+                this.x = random(0, width);
+                this.y = random(0, height);
+                this.size = random(1, 3);
+                this.speedX = random(-0.5, 0.5);
+                this.speedY = random(-0.5, 0.5);
+            }
+            update() {
+                this.x += this.speedX;
+                this.y += this.speedY;
+                if (this.x < 0 || this.x > width) this.speedX *= -1;
+                if (this.y < 0 || this.y > height) this.speedY *= -1;
+            }
+            draw() {
+                ctx.fillStyle = 'white';
+                ctx.beginPath();
+                ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
+                ctx.fill();
+            }
+        }
+
+        for (let i = 0; i < particleCount; i++) {
+            particles.push(new Particle());
+        }
+
+        function animate() {
+            ctx.clearRect(0, 0, width, height);
+            particles.forEach(p => {
+                p.update();
+                p.draw();
+            });
+
+            // Draw lines
+            for (let i = 0; i < particleCount; i++) {
+                for (let j = i + 1; j < particleCount; j++) {
+                    let dx = particles[i].x - particles[j].x;
+                    let dy = particles[i].y - particles[j].y;
+                    let dist = Math.sqrt(dx*dx + dy*dy);
+                    if (dist < 100) {
+                        ctx.strokeStyle = 'rgba(255,255,255,' + (1 - dist / 100) + ')';
+                        ctx.lineWidth = 0.5;
+                        ctx.beginPath();
+                        ctx.moveTo(particles[i].x, particles[i].y);
+                        ctx.lineTo(particles[j].x, particles[j].y);
+                        ctx.stroke();
+                    }
+                }
+            }
+
+            requestAnimationFrame(animate);
+        }
+
+        animate();
+
+        window.addEventListener('resize', () => {
+            width = canvas.width = window.innerWidth;
+            height = canvas.height = window.innerHeight;
+        });
+    </script>
+</body>
+</html>
